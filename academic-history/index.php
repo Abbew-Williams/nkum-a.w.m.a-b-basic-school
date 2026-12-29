@@ -1,0 +1,1 @@
+<?php $pageTitle='Student Academic History'; $description='Follow student progress across academic years and terms.'; require __DIR__ . '/../includes/module-page.php';

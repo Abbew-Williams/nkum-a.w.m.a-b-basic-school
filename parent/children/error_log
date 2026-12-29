@@ -1,0 +1,4 @@
+[29-Aug-2026 13:20:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/opanobej/public_html/parent/children/child.php:63
+Stack trace:
+#0 {main}
+  thrown in /home/opanobej/public_html/parent/children/child.php on line 63
