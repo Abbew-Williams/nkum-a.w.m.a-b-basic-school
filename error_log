@@ -1,0 +1,33 @@
+[29-Aug-2026 11:14:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/opanobej/public_html/term.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/opanobej/public_html/term.php on line 21
+[30-Aug-2026 12:43:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/opanobej/public_html/term.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/opanobej/public_html/term.php on line 21
+[30-Aug-2026 13:36:18 UTC] Password reset error: Enter a valid email address and name.
+[30-Aug-2026 22:45:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/opanobej/public_html/term.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/opanobej/public_html/term.php on line 21
+[30-Aug-2026 23:50:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/opanobej/public_html/term.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/opanobej/public_html/term.php on line 21
+[02-Sep-2026 05:42:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/opanobej/public_html/term.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/opanobej/public_html/term.php on line 21
+[02-Sep-2026 15:04:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/opanobej/public_html/term.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/opanobej/public_html/term.php on line 21
+[02-Sep-2026 21:36:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/opanobej/public_html/term.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/opanobej/public_html/term.php on line 21
+[03-Sep-2026 00:50:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/opanobej/public_html/term.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/opanobej/public_html/term.php on line 21
